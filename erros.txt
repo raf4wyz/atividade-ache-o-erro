@@ -1,0 +1,10 @@
+erro na linha 1: faltou colocar async na função para poder usar await.
+erro na linha 2: o ID esta maiúsculo, e na linha 1 esta maiúsculo.
+erro na linha 5: faltou colocar await no fetch para esperar a resposta da API.
+erro na linha 7: a condição está invertida. O correto é (!resposta.ok).
+erro na linha 8: faltou colocar o await e os parentêses em resposta.json().
+erro na linha 15: faltou colocar (erro) no catch para conseguir mostrar a mensagem de erro.
+erro no html: não está lincado
+
+
+
